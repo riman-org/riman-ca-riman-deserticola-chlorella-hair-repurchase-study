@@ -862,5 +862,9 @@
       ],
       "conclusion": "Cette étude confirme que la technologie Deserticola™ Chlorella Ferment de RIMAN Skincare offre des bénéfices validés cliniquement pour l'hydratation du cuir chevelu et l'apparence des cheveux, résonnant fortement avec les consommateurs canadiens confrontés à des climats secs et froids. Avec un taux d'accord de 84 % sur l'apaisement du cuir chevelu hivernal et une reconnaissance de 93,5 % de la réduction des nœuds, la performance fonctionnelle du produit est indéniable. Cependant, le NPS profondément négatif (-55,5) signale un désaccord grave entre la valeur perçue et la sensibilité au prix, en particulier parmi les segments à revenus moyens. Les données indiquent que, bien que les utilisateurs fassent confiance à la science derrière le Loliolide, ils hésitent à s'engager dans le rituel complet en raison des coûts initiaux élevés et des résultats visibles retardés. Les recommandations stratégiques incluent l'optimisation du prix du kit de démarrage dans la fourchette de 51-80 CAD, l'amélioration du contenu éducatif sur le calendrier d'efficacité de 1 à 3 mois et l'exploitation des canaux B2B où la validation professionnelle favorise des taux d'adoption plus élevés. Aborder ces points de friction est crucial pour convertir les utilisateurs d'essai très satisfaits en clients fidèles à long terme dans le paysage dermocosmétique canadien concurrentiel."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
